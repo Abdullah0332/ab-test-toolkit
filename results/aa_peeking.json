@@ -1,0 +1,181 @@
+{
+  "params": {
+    "data": "synthetic Bernoulli conversions",
+    "base_rate": 0.1,
+    "lift": 0.0,
+    "n_per_arm": 10000,
+    "alpha": 0.05,
+    "n_sims": 100000,
+    "seed": 42
+  },
+  "rows": [
+    {
+      "n_looks": 1,
+      "rule": "naive",
+      "rejection_rate": 0.04904,
+      "std_error": 0.0006828988094879065
+    },
+    {
+      "n_looks": 1,
+      "rule": "bonferroni",
+      "rejection_rate": 0.04904,
+      "std_error": 0.0006828988094879065
+    },
+    {
+      "n_looks": 1,
+      "rule": "pocock",
+      "rejection_rate": 0.04904,
+      "std_error": 0.0006828988094879065
+    },
+    {
+      "n_looks": 1,
+      "rule": "obrien_fleming",
+      "rejection_rate": 0.04904,
+      "std_error": 0.0006828988094879065
+    },
+    {
+      "n_looks": 2,
+      "rule": "naive",
+      "rejection_rate": 0.08384,
+      "std_error": 0.0008764180189840918
+    },
+    {
+      "n_looks": 2,
+      "rule": "bonferroni",
+      "rejection_rate": 0.04393,
+      "std_error": 0.0006480752664621602
+    },
+    {
+      "n_looks": 2,
+      "rule": "pocock",
+      "rejection_rate": 0.05082,
+      "std_error": 0.0006945309755511268
+    },
+    {
+      "n_looks": 2,
+      "rule": "obrien_fleming",
+      "rejection_rate": 0.0506,
+      "std_error": 0.0006931063410473172
+    },
+    {
+      "n_looks": 5,
+      "rule": "naive",
+      "rejection_rate": 0.14074,
+      "std_error": 0.0010996920132473457
+    },
+    {
+      "n_looks": 5,
+      "rule": "bonferroni",
+      "rejection_rate": 0.03252,
+      "std_error": 0.0005609139827103618
+    },
+    {
+      "n_looks": 5,
+      "rule": "pocock",
+      "rejection_rate": 0.04907,
+      "std_error": 0.0006830968825869432
+    },
+    {
+      "n_looks": 5,
+      "rule": "obrien_fleming",
+      "rejection_rate": 0.04974,
+      "std_error": 0.0006875022356327287
+    },
+    {
+      "n_looks": 10,
+      "rule": "naive",
+      "rejection_rate": 0.19282,
+      "std_error": 0.0012475594078038927
+    },
+    {
+      "n_looks": 10,
+      "rule": "bonferroni",
+      "rejection_rate": 0.02471,
+      "std_error": 0.0004909115592446362
+    },
+    {
+      "n_looks": 10,
+      "rule": "pocock",
+      "rejection_rate": 0.04861,
+      "std_error": 0.0006800519678671624
+    },
+    {
+      "n_looks": 10,
+      "rule": "obrien_fleming",
+      "rejection_rate": 0.05019,
+      "std_error": 0.0006904416260626238
+    },
+    {
+      "n_looks": 20,
+      "rule": "naive",
+      "rejection_rate": 0.24731,
+      "std_error": 0.0013643597908909511
+    },
+    {
+      "n_looks": 20,
+      "rule": "bonferroni",
+      "rejection_rate": 0.01837,
+      "std_error": 0.00042464741963186355
+    },
+    {
+      "n_looks": 20,
+      "rule": "pocock",
+      "rejection_rate": 0.05048,
+      "std_error": 0.0006923277374192081
+    },
+    {
+      "n_looks": 20,
+      "rule": "obrien_fleming",
+      "rejection_rate": 0.05003,
+      "std_error": 0.0006893982818371395
+    },
+    {
+      "n_looks": 50,
+      "rule": "naive",
+      "rejection_rate": 0.31834,
+      "std_error": 0.0014730907792800821
+    },
+    {
+      "n_looks": 50,
+      "rule": "bonferroni",
+      "rejection_rate": 0.01138,
+      "std_error": 0.00033541758451220173
+    },
+    {
+      "n_looks": 50,
+      "rule": "pocock",
+      "rejection_rate": 0.0503,
+      "std_error": 0.0006911577967439852
+    },
+    {
+      "n_looks": 50,
+      "rule": "obrien_fleming",
+      "rejection_rate": 0.04923,
+      "std_error": 0.000684152081777144
+    },
+    {
+      "n_looks": 100,
+      "rule": "naive",
+      "rejection_rate": 0.37158,
+      "std_error": 0.0015280978489612502
+    },
+    {
+      "n_looks": 100,
+      "rule": "bonferroni",
+      "rejection_rate": 0.00749,
+      "std_error": 0.00027265179075150047
+    },
+    {
+      "n_looks": 100,
+      "rule": "pocock",
+      "rejection_rate": 0.04954,
+      "std_error": 0.0006861908510028388
+    },
+    {
+      "n_looks": 100,
+      "rule": "obrien_fleming",
+      "rejection_rate": 0.05044,
+      "std_error": 0.0006920679619806135
+    }
+  ]
+}

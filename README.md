@@ -169,8 +169,7 @@ The single-look row matches the formula (81.84% simulated, 81.8% predicted). The
 
 ## Not run yet
 
-- The GitHub Actions workflow in `.github/workflows/tests.yml`, which runs `pytest -q` on Python 3.10 and 3.13. The file is in the repo but the repo has not been pushed, so the workflow has never run. It needs a GitHub repository with Actions enabled.
-- Python 3.10 to 3.12. The tests have only been run on Python 3.13.9 on macOS. The CI matrix includes 3.10, and the code is not known to use anything newer than 3.10 syntax, but that is untested until the workflow runs.
+- Python 3.11 and 3.12. The GitHub Actions workflow runs `pytest -q` on 3.10 and 3.13 only (both passed on 20 December 2026); locally only 3.13.9 on macOS was run.
 - Real experiment data. Every result above is synthetic. Running the tools on a real experiment needs conversion counts or per-user metric values from a real product.
 - Installing from a built wheel or from PyPI. Only the editable install (`pip install -e .`) has been used.
 

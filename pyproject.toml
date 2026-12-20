@@ -7,7 +7,7 @@ name = "ab-test-toolkit"
 version = "0.1.0"
 description = "Library and CLI for A/B test planning and analysis, with a simulation of what peeking does to the false-positive rate."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "Muhammad Abdullah Khan" }]

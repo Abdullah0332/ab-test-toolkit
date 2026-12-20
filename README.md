@@ -47,7 +47,7 @@ Notes on the methods:
 
 ## How to run
 
-Needs Python 3.10 or later. Dependencies are numpy and scipy, with matplotlib for the chart. No API keys, accounts or downloads are needed. All data is generated locally.
+Needs Python 3.11 or later. Dependencies are numpy and scipy, with matplotlib for the chart. No API keys, accounts or downloads are needed. All data is generated locally.
 
 ```bash
 python3 -m venv .venv
@@ -169,7 +169,7 @@ The single-look row matches the formula (81.84% simulated, 81.8% predicted). The
 
 ## Not run yet
 
-- Python 3.11 and 3.12. The GitHub Actions workflow runs `pytest -q` on 3.10 and 3.13 only (both passed on 20 December 2026); locally only 3.13.9 on macOS was run.
+- Python 3.12 and 3.14. The GitHub Actions workflow runs `pytest -q` on 3.11 and 3.15 only (both passed on 20 December 2026); locally 3.13.9 and 3.15.3 on macOS were run.
 - Real experiment data. Every result above is synthetic. Running the tools on a real experiment needs conversion counts or per-user metric values from a real product.
 - Installing from a built wheel or from PyPI. Only the editable install (`pip install -e .`) has been used.
 
